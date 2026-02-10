@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KaliVibeCoding | Code the Life You Want</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Montserrat:wght@300;400;600;700;900&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background Grid -->
+    <canvas id="sonicGrid" class="sonic-grid-bg"></canvas>
+    
+    <!-- Floating Rings (Sonic Style) -->
+    <div class="ring-container" id="ringContainer"></div>
+
+    <!-- Navigation -->
+    <nav class="nav-bar">
+        <div class="nav-content">
+            <div class="logo-container">
+                <div class="sonic-ring-logo"></div>
+                <span class="logo-text">KaliVibe<span class="logo-accent">Coding</span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#programs" class="nav-link">Programs</a></li>
+                <li><a href="#founders" class="nav-link">Founders</a></li>
+                <li><a href="#contact" class="nav-link cta-btn">Get Started</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="speed-lines"></div>
+        <div class="hero-content">
+            <div class="glitch-container">
+                <h1 class="hero-title" data-text="CODE THE LIFE YOU WANT">
+                    CODE THE LIFE YOU WANT
+                </h1>
+            </div>
+            <div class="sonic-trail"></div>
+            <p class="hero-subtitle">
+                Master <span class="highlight-pink">AI Technology</span> + Build 
+                <span class="highlight-gold">Perfect Credit</span> = 
+                <span class="highlight-blue">Financial Freedom</span>
+            </p>
+            <div class="hero-cta-group">
+                <button class="sonic-btn primary-btn">
+                    <span class="btn-text">Start Your Journey</span>
+                    <div class="btn-rings"></div>
+                </button>
+                <button class="sonic-btn secondary-btn">
+                    <span class="btn-text">View Programs</span>
+                </button>
+            </div>
+            <div class="scroll-indicator">
+                <div class="sonic-arrow-down"></div>
+                <span>Scroll to Level Up</span>
+            </div>
+        </div>
+        
+        <!-- Animated Palm Trees -->
+        <div class="palm-tree palm-left"></div>
+        <div class="palm-tree palm-right"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="checkered-bg"></div>
+        <div class="container">
+            <div class="section-header">
+                <div class="sonic-dash-line"></div>
+                <h2 class="section-title">THE KALIVIBE DIFFERENCE</h2>
+                <div class="sonic-dash-line reverse"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-card tech-card">
+                    <div class="card-icon">
+                        <div class="rotating-ring"></div>
+                        <span class="icon-text">&lt;/&gt;</span>
+                    </div>
+                    <h3>Tech Mastery</h3>
+                    <p>Learn AI, automation, full-stack development, and software engineering from industry pros. Build production-ready systems that generate income.</p>
+                    <div class="speed-line-accent"></div>
+                </div>
+
+                <div class="about-card money-card">
+                    <div class="card-icon">
+                        <div class="rotating-ring gold"></div>
+                        <span class="icon-text">💎</span>
+                    </div>
+                    <h3>Credit Power</h3>
+                    <p>Master credit repair, financial literacy, and wealth building. Learn the exact strategies to boost your score and unlock capital.</p>
+                    <div class="speed-line-accent"></div>
+                </div>
+
+                <div class="about-card legacy-card">
+                    <div class="card-icon">
+                        <div class="rotating-ring blue"></div>
+                        <span class="icon-text">🚀</span>
+                    </div>
+                    <h3>Build Legacy</h3>
+                    <p>Combine tech skills + financial health = business ownership. Create generational wealth and the freedom to code the life you want.</p>
+                    <div class="speed-line-accent"></div>
+                </div>
+            </div>
+
+            <div class="stats-row">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="750">0</div>
+                    <div class="stat-label">Avg Credit Score Gain</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="95">0</div>
+                    <div class="stat-label">% Job Placement Rate</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="187">0</div>
+                    <div class="stat-label">Businesses Launched</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="programs-section">
+        <div class="loop-de-loop-bg"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">POWER-UP PROGRAMS</h2>
+                <p class="section-subtitle">Choose Your Path to Financial Freedom</p>
+            </div>
+
+            <div class="programs-grid">
+                <!-- Program Card 1 -->
+                <div class="program-card">
+                    <div class="card-glow pink-glow"></div>
+                    <div class="card-header">
+                        <div class="program-icon">🤖</div>
+                        <h3>AI & Automation Mastery</h3>
+                    </div>
+                    <div class="card-body">
+                        <ul class="feature-list">
+                            <li>AI Agent Architecture</li>
+                            <li>Automation Workflows</li>
+                            <li>Multi-Agent Systems</li>
+                            <li>Income Generation Strategy</li>
+                        </ul>
+                        <div class="program-outcome">
+                            <strong>Outcome:</strong> Build AI systems that run while you sleep
+                        </div>
+                    </div>
+                    <button class="program-btn">
+                        <span>Enroll Now</span>
+                        <div class="btn-trail"></div>
+                    </button>
+                </div>
+
+                <!-- Program Card 2 -->
+                <div class="program-card featured">
+                    <div class="featured-badge">MOST POPULAR</div>
+                    <div class="card-glow gold-glow"></div>
+                    <div class="card-header">
+                        <div class="program-icon">💎</div>
+                        <h3>Full-Stack + Credit Building</h3>
+                    </div>
+                    <div class="card-body">
+                        <ul class="feature-list">
+                            <li>Modern Web Development</li>
+                            <li>API Design & Cloud Deploy</li>
+                            <li>Credit Score Optimization</li>
+                            <li>Business Credit Building</li>
+                        </ul>
+                        <div class="program-outcome">
+                            <strong>Outcome:</strong> Tech skills + 700+ credit score
+                        </div>
+                    </div>
+                    <button class="program-btn">
+                        <span>Enroll Now</span>
+                        <div class="btn-trail"></div>
+                    </button>
+                </div>
+
+                <!-- Program Card 3 -->
+                <div class="program-card">
+                    <div class="card-glow blue-glow"></div>
+                    <div class="card-header">
+                        <div class="program-icon">🏆</div>
+                        <h3>Credit Mastery & Wealth</h3>
+                    </div>
+                    <div class="card-body">
+                        <ul class="feature-list">
+                            <li>FCRA Compliance Training</li>
+                            <li>Credit Dispute Strategies</li>
+                            <li>Debt Restructuring</li>
+                            <li>Investment & Asset Building</li>
+                        </ul>
+                        <div class="program-outcome">
+                            <strong>Outcome:</strong> Financial freedom & legacy building
+                        </div>
+                    </div>
+                    <button class="program-btn">
+                        <span>Enroll Now</span>
+                        <div class="btn-trail"></div>
+                    </button>
+                </div>
+
+                <!-- Program Card 4 -->
+                <div class="program-card">
+                    <div class="card-glow pink-glow"></div>
+                    <div class="card-header">
+                        <div class="program-icon">🚀</div>
+                        <h3>Fintech Entrepreneur Track</h3>
+                    </div>
+                    <div class="card-body">
+                        <ul class="feature-list">
+                            <li>Fintech App Development</li>
+                            <li>Business Plan Mastery</li>
+                            <li>Investor Pitch Training</li>
+                            <li>Capital Access Strategies</li>
+                        </ul>
+                        <div class="program-outcome">
+                            <strong>Outcome:</strong> Launch your own fintech business
+                        </div>
+                    </div>
+                    <button class="program-btn">
+                        <span>Enroll Now</span>
+                        <div class="btn-trail"></div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founders Section -->
+    <section id="founders" class="founders-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">MEET THE ARCHITECTS</h2>
+                <p class="section-subtitle">Building Legacies Through Code & Capital</p>
+            </div>
+
+            <div class="founders-grid">
+                <!-- Rick Jefferson -->
+                <div class="founder-card">
+                    <div class="founder-image-wrapper">
+                        <div class="image-glow pink-glow"></div>
+                        <div class="founder-image rick-image">
+                            <div class="sonic-speed-effect"></div>
+                        </div>
+                        <div class="founder-badge">CO-FOUNDER & CEO</div>
+                    </div>
+                    <div class="founder-info">
+                        <h3 class="founder-name">Rick Jefferson</h3>
+                        <p class="founder-title">Chief Technology Architect</p>
+                        <p class="founder-bio">
+                            Enterprise AI systems architect and full-stack engineer. Specializes in scalable automation, multi-agent orchestration, and production-ready systems. Teaching real-world tech skills that generate income and build businesses.
+                        </p>
+                        <div class="founder-expertise">
+                            <span class="expertise-tag">AI/ML Systems</span>
+                            <span class="expertise-tag">Automation</span>
+                            <span class="expertise-tag">Full-Stack</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Angel Lewis -->
+                <div class="founder-card">
+                    <div class="founder-image-wrapper">
+                        <div class="image-glow gold-glow"></div>
+                        <div class="founder-image angel-image">
+                            <div class="sonic-speed-effect"></div>
+                        </div>
+                        <div class="founder-badge gold">CO-FOUNDER & CFO</div>
+                    </div>
+                    <div class="founder-info">
+                        <h3 class="founder-name">Angel Lewis</h3>
+                        <p class="founder-title">Chief Financial Education Officer</p>
+                        <p class="founder-bio">
+                            Financial empowerment specialist with deep expertise in credit education and wealth-building. Transforms complex financial concepts into actionable strategies that unlock capital and build generational wealth.
+                        </p>
+                        <div class="founder-expertise">
+                            <span class="expertise-tag gold">Credit Mastery</span>
+                            <span class="expertise-tag gold">Financial Literacy</span>
+                            <span class="expertise-tag gold">Wealth Building</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="cta-section">
+        <div class="cta-background">
+            <div class="sunset-gradient"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">READY TO CODE YOUR LIFE?</h2>
+                <p class="cta-subtitle">Join hundreds building tech skills, perfect credit, and lasting wealth.</p>
+                
+                <form class="cta-form">
+                    <div class="form-row">
+                        <input type="text" placeholder="Your Name" class="sonic-input" required>
+                        <input type="email" placeholder="Your Email" class="sonic-input" required>
+                    </div>
+                    <div class="form-row">
+                        <select class="sonic-input" required>
+                            <option value="">Select Your Goal</option>
+                            <option value="tech">Learn Tech Skills</option>
+                            <option value="credit">Fix My Credit</option>
+                            <option value="both">Both Tech + Credit</option>
+                            <option value="business">Start a Business</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <span>START YOUR JOURNEY</span>
+                        <div class="btn-rings-trail"></div>
+                    </button>
+                </form>
+
+                <div class="social-links">
+                    <a href="#" class="social-icon">
+                        <div class="icon-ring"></div>
+                        <span>💼</span>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <div class="icon-ring"></div>
+                        <span>🐦</span>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <div class="icon-ring"></div>
+                        <span>📸</span>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <div class="icon-ring"></div>
+                        <span>▶️</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="sonic-ring-logo"></div>
+                        <span>KaliVibeCoding</span>
+                    </div>
+                    <p class="footer-tagline">Code the Life You Want</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Programs</h4>
+                        <ul>
+                            <li><a href="#">AI & Automation</a></li>
+                            <li><a href="#">Full-Stack Dev</a></li>
+                            <li><a href="#">Credit Mastery</a></li>
+                            <li><a href="#">Fintech Track</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Our Founders</a></li>
+                            <li><a href="#">Success Stories</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Free Tools</a></li>
+                            <li><a href="#">Credit Calculator</a></li>
+                            <li><a href="#">Career Pathways</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 KaliVibeCoding Financial Technology Institute. All rights reserved.</p>
+                <p class="footer-credits">Co-Founded by Rick Jefferson & Angel Lewis</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
